@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "field_mapping": {
+    "Basic": {"keyword": 0, "definition": 1},
+    "Cloze": {"keyword": 0, "definition": 1}
+  }
+}
